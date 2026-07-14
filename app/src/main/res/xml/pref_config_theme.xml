@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <io.legado.app.lib.prefs.IconListPreference
+        android:defaultValue="ic_launcher"
+        android:entries="@array/icon_names"
+        android:entryValues="@array/icons"
+        android:key="launcherIcon"
+        android:summary="@string/change_icon_summary"
+        android:title="@string/change_icon"
+        app:iconSpaceReserved="false"
+        app:icons="@array/icons" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="welcomeStyle"
+        android:title="@string/welcome_style"
+        android:summary="@string/welcome_style_summary" />
+
+    <io.legado.app.lib.prefs.SwitchPreference
+        android:defaultValue="true"
+        android:key="transparentStatusBar"
+        android:summary="@string/status_bar_immersion"
+        android:title="@string/immersion_status_bar"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.SwitchPreference
+        android:defaultValue="true"
+        android:key="immNavigationBar"
+        android:summary="@string/imm_navigation_bar_s"
+        android:title="@string/imm_navigation_bar"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="barElevation"
+        android:summary="@string/bar_elevation_s"
+        android:title="@string/bar_elevation"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="fontScale"
+        android:summary="@string/font_scale_summary"
+        android:title="@string/font_scale"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="coverConfig"
+        android:title="@string/cover_config"
+        android:summary="@string/cover_config_summary"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="themeList"
+        android:summary="@string/theme_list_summary"
+        android:title="@string/theme_list"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.PreferenceCategory
+        android:key="dayThemeCategory"
+        android:title="@string/day"
+        app:allowDividerAbove="true"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false"
+        app:layout="@layout/view_preference_category">
+
+        <io.legado.app.lib.prefs.ColorPreference
+            android:defaultValue="@color/default_primary"
+            android:key="colorPrimary"
+            android:title="@string/primary"
+            app:cpv_dialogType="preset"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.ColorPreference
+            android:defaultValue="@color/default_accent"
+            android:key="colorAccent"
+            android:title="@string/accent"
+            app:cpv_dialogType="preset"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.ColorPreference
+            android:defaultValue="@color/default_background"
+            android:key="colorBackground"
+            android:title="@string/background_color"
+            app:cpv_dialogType="preset"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.ColorPreference
+            android:defaultValue="@color/default_bottom_background"
+            android:key="colorBottomBackground"
+            android:title="@string/navbar_color"
+            app:allowDividerAbove="false"
+            app:allowDividerBelow="false"
+            app:cpv_dialogType="preset"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="backgroundImage"
+            android:title="@string/background_image" />
+
+        <io.legado.app.lib.prefs.SwitchPreference
+            android:defaultValue="false"
+            android:key="transparentNavBar"
+            android:title="@string/immersion_nav_bar"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="saveDayTheme"
+            android:title="@string/save_theme_config"
+            app:allowDividerAbove="false"
+            app:allowDividerBelow="false"
+            app:iconSpaceReserved="false" />
+
+    </io.legado.app.lib.prefs.PreferenceCategory>
+
+    <io.legado.app.lib.prefs.PreferenceCategory
+        android:key="nightThemeCategory"
+        android:title="@string/night"
+        app:allowDividerAbove="true"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false"
+        app:layout="@layout/view_preference_category">
+
+        <io.legado.app.lib.prefs.ColorPreference
+            android:defaultValue="@color/default_night_primary"
+            android:key="colorPrimaryNight"
+            android:title="@string/primary"
+            app:cpv_dialogType="preset"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.ColorPreference
+            android:defaultValue="@color/default_night_accent"
+            android:key="colorAccentNight"
+            android:title="@string/accent"
+            app:cpv_dialogType="preset"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.ColorPreference
+            android:defaultValue="@color/default_night_background"
+            android:key="colorBackgroundNight"
+            android:title="@string/background_color"
+            app:cpv_dialogType="preset"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.ColorPreference
+            android:defaultValue="@color/default_night_bottom_background"
+            android:key="colorBottomBackgroundNight"
+            android:title="@string/navbar_color"
+            app:cpv_dialogType="preset"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="backgroundImageNight"
+            android:title="@string/background_image" />
+
+        <io.legado.app.lib.prefs.SwitchPreference
+            android:defaultValue="false"
+            android:key="transparentNavBarNight"
+            android:title="@string/immersion_nav_bar"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="saveNightTheme"
+            android:title="@string/save_theme_config"
+            app:allowDividerAbove="false"
+            app:allowDividerBelow="false"
+            app:iconSpaceReserved="false" />
+
+    </io.legado.app.lib.prefs.PreferenceCategory>
+
+</androidx.preference.PreferenceScreen>
